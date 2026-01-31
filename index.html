@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin KillerZ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  /* --- Body & Background --- */
+  body {
+    margin:0;
+    font-family:'Inter', sans-serif;
+    background: linear-gradient(135deg, #ff0000, #000000, #ffffff);
+    color:#eaeaea;
+    min-height:100vh;
+  }
+  .container {
+    max-width:900px;
+    margin:auto;
+    padding:80px 20px;
+    text-align:center;
+  }
+
+  /* --- Hero Section --- */
+  h1 {
+    font-size:6rem;
+    font-weight:900;
+    color:#ff0000;
+    margin-bottom:15px;
+    line-height:1.1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+  h1 span {
+    font-size:6rem; /* same height as heading text */
+    margin:0 15px; /* spacing around Kanji */
+    vertical-align:middle;
+    background: linear-gradient(90deg, #ff4444, #ffffff, #ff0000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes glow {
+    0% { filter: drop-shadow(0 0 3px #ff0000) drop-shadow(0 0 5px #ffffff); }
+    50% { filter: drop-shadow(0 0 5px #ff4444) drop-shadow(0 0 8px #fff); }
+    100% { filter: drop-shadow(0 0 3px #ff0000) drop-shadow(0 0 5px #ffffff); }
+  }
+
+  .tagline {
+    font-size:1.4rem;
+    color:#ddd;
+    margin-bottom:25px;
+  }
+  .description {
+    font-size:1.3rem; /* enlarged */
+    font-weight:700;
+    color:#eee;
+    margin-bottom:50px;
+    line-height:1.6;
+  }
+
+  /* --- Hero Join Button --- */
+  .hero-button {
+    display:inline-block;
+    padding:25px 60px;
+    margin:20px 0 60px 0;
+    background:#ff0000;
+    color:#fff;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:700;
+    font-size:1.6rem;
+    transition:0.3s;
+  }
+  .hero-button:hover { 
+    background:#cc0000; 
+    transform:scale(1.05);
+  }
+
+  /* --- Dropdowns --- */
+  .dropdown {
+    margin-bottom:25px;
+    text-align:left;
+  }
+  .dropbtn {
+    width:100%;
+    padding:15px 20px;
+    font-weight:700;
+    cursor:pointer;
+    border:none;
+    background:#ff0000;
+    color:#fff;
+    outline:none;
+    border-radius:8px;
+    text-align:left;
+    transition:0.3s;
+    font-size:1.1rem;
+  }
+  .dropbtn:hover { background:#cc0000; }
+
+  .dropdown-content {
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.5s ease;
+    background:#111;
+    border-radius:8px;
+    margin-top:5px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.6);
+  }
+
+  .dropdown-content ul { 
+    list-style:none; 
+    padding:15px 25px; 
+    margin:0;
+  }
+  .dropdown-content ul li { 
+    margin-bottom:12px; 
+    font-size:1.05rem; 
+    font-weight:700;
+  }
+
+  .dropdown-content ul li span.arrow {
+    color:#ff4444;
+    margin-right:8px;
+  }
+  .dropdown-content ul li span.kanji {
+    color:#ffffff;
+    margin-right:6px;
+  }
+
+  .dropdown-content div {
+    padding:15px 25px;
+    color:#ccc;
+    font-size:0.95rem;
+    font-weight:700; /* Bold Crew Ad text */
+    white-space:pre-line;
+    line-height:1.5;
+  }
+
+  /* --- Footer --- */
+  footer { 
+    margin-top:60px; 
+    color:#bbb; 
+    font-size:0.85rem; 
+    text-align:center; 
+  }
+
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HERO -->
+  <h1>
+    <span>刀✦刃</span> Admin KillerZ <span>刃✦刀</span>
+  </h1>
+  <div class="tagline">Elite PvP Crew · Control the Fight</div>
+  <div class="description">
+    Join the elite PvP crew, dominate battles, and level up your skills. Be part of the legend!
+  </div>
+
+  <!-- HERO BUTTON -->
+  <a href="https://www.roblox.com/users/3840882663/profile" target="_blank" class="hero-button">Join</a>
+
+  <!-- DROPDOWN 1: Crew Stats -->
+  <div class="dropdown">
+    <button class="dropbtn" onclick="toggleDropdown('stats', this)">Crew Stats ▼</button>
+    <div class="dropdown-content" id="stats">
+      <ul>
+        <li><span class="arrow">⟶</span><span class="kanji">刃</span>Win Rate — 100%</li>
+        <li><span class="arrow">⟶</span><span class="kanji">影</span>Regions — Asia</li>
+        <li><span class="arrow">⟶</span><span class="kanji">戦</span>Members — 1800+</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- DROPDOWN 2: Crew Ad -->
+  <div class="dropdown">
+    <button class="dropbtn" onclick="toggleDropdown('ad', this)">Crew Ad ▼</button>
+    <div class="dropdown-content" id="ad">
+      <div>
+《刀✦刃》✧〔 Admin KillerZ 〕✧《刃✦刀》
+⎻⎻——影≿━━━༺戦༻━━━━≾影——⎻⎻
+
+Built through discipline. Proven through war.
+
+⎻⎻——影≿━━━༺戦༻━━━━≾影——⎻⎻
+▬▬|══ About Admin KillerZ ══|▬▬
+
+✦・刃 A competitive Blox Fruits crew focused on high-level PvP
+✦・刃 Respect-driven, non-toxic environment
+✦・刃 Strong coordination backed by trust and unity
+✦・刃 Structured training for organized wars
+✦・刃 Reliable assistance to allies during conflicts
+
+▬▬|══ Strengths & Benefits ══|▬▬
+
+✷・影 Consistent PvP growth and skill refinement
+✷・影 Crew wars, events, and competitive opportunities
+✷・影 Strategic alliances with serious crews
+✷・影 Active members who contribute and participate
+✷・影 Always prepared for war scenarios
+✷・影 Private servers dedicated to training
+
+》◈【刃✧刃】≼ Crew Info ≽【刃✧刃◈《
+
+𓏵 Admin KillerZ emphasizes efficiency, teamwork, and control in battle
+𓏵 We look for sensible, skilled crews for long-term alliances
+𓏵 Divisions and sub-crews are welcome with full backing
+
+◣★◢▬▬▭▭▭・▭▭◱◸ ADMIN KILLERZ ◹◲▭▭・▭▭▭▬▬◣★◢
+Known for organized war teams across multiple regions
+◇▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬◇
+Power through unity. Respect through strength.
+◇▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬◇
+Step in. Stand firm. Admin KillerZ
+      </div>
+    </div>
+  </div>
+
+  <footer>© Admin KillerZ</footer>
+</div>
+
+<script>
+function toggleDropdown(id, btn){
+  const el = document.getElementById(id);
+  const isOpen = el.style.maxHeight && el.style.maxHeight !== "0px";
+  if(isOpen){
+    el.style.maxHeight = "0";
+    btn.innerHTML = btn.innerHTML.replace('▲','▼');
+  } else {
+    el.style.maxHeight = el.scrollHeight + "px";
+    btn.innerHTML = btn.innerHTML.replace('▼','▲');
+  }
+}
+</script>
+</body>
+</html>
